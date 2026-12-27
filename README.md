@@ -26,7 +26,7 @@ A composed DynamoDB table molecule wrapping the `tf-atom-dynamodb-table-aws` ato
 
 ```hcl
 module "table" {
-  source = "git::https://github.com/PlatformStackPulse/tf-molecule-dynamodb-table-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-molecule-dynamodb-table-aws.git?ref=v1.2.1"
 
   # tf-label identity
   namespace = "psp"
@@ -64,7 +64,7 @@ No providers.
 
 | Name | Source | Version |
 |------|--------|---------|
-| <a name="module_table"></a> [table](#module\_table) | git::https://github.com/PlatformStackPulse/tf-atom-dynamodb-table-aws.git | f10c72f7cbb600962ab24d00ab6489163346af0c |
+| <a name="module_table"></a> [table](#module\_table) | git::https://github.com/PlatformStackPulse/tf-atom-dynamodb-table-aws.git | v1.2.0 |
 | <a name="module_this"></a> [this](#module\_this) | git::https://github.com/PlatformStackPulse/tf-label.git | v1.0.0 |
 
 ### Resources
