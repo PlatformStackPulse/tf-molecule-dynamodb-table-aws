@@ -1,6 +1,6 @@
 # Molecule: DynamoDB Table with KMS Encryption
 module "table" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-dynamodb-table-aws.git?ref=f10c72f7cbb600962ab24d00ab6489163346af0c"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-dynamodb-table-aws.git?ref=v1.2.0"
 
   context                        = module.this.context
   billing_mode                   = var.billing_mode
