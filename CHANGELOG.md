@@ -1,6 +1,18 @@
 # Changelog
 
 
+<a name="v1.2.0"></a>
+## [v1.2.0](https://github.com/PlatformStackPulse/Terraform-module-base-template/compare/v1.1.1-feat-dynamodb-streams-support.6...v1.2.0) (2026-07-31)
+
+### Documentation
+
+- **changelog:** update CHANGELOG.md [skip ci] ([5fdb509](https://github.com/PlatformStackPulse/Terraform-module-base-template/commit/5fdb509698352d68ffa74d4c3d142ad694812838))
+
+### Features
+
+- **streams:** expose stream_enabled and stream_view_type ([#1](https://github.com/PlatformStackPulse/Terraform-module-base-template/issues/1)) ([e641b16](https://github.com/PlatformStackPulse/Terraform-module-base-template/commit/e641b16227657f1b05e852ba968009311f7f76f1))
+
+
 <a name="v1.1.1-feat-dynamodb-streams-support.6"></a>
 ## [v1.1.1-feat-dynamodb-streams-support.6](https://github.com/PlatformStackPulse/Terraform-module-base-template/compare/v1.0.1-feat-implement-molecule.2...v1.1.1-feat-dynamodb-streams-support.6) (2026-07-31)
 
